@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #fff8f0;
+  --panel: #bfd4ff;
+  --panel-soft: #dce8ff;
+  --ink: #0b2a6f;
+  --ink-muted: #294688;
+  --script: #ffffff;
+  --accent: #ff6b5e;
+  --accent-ink: #ffffff;
+  --border: rgba(11, 42, 111, 0.14);
+}
+
+:root[data-theme="dark"] {
+  --bg: #07173d;
+  --panel: #0e2a66;
+  --panel-soft: #14367d;
+  --ink: #e2ecff;
+  --ink-muted: #a6c0f5;
+  --script: #ffffff;
+  --accent: #ff7f73;
+  --accent-ink: #07173d;
+  --border: rgba(207, 224, 255, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body), system-ui, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 12px;
+}
+
+@keyframes write {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+.write {
+  animation: write 1.6s cubic-bezier(0.65, 0, 0.35, 1) 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .write {
+    animation: none;
+  }
+}
