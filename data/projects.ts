@@ -123,7 +123,12 @@ export const projects: Project[] = [
     image: "/projects/foodpass1.png", // TODO: sube tu captura en public/projects/ y descomenta esta línea
     images: [
       "/projects/foodpass1.png", 
-      "/projects/foodpass2.png"
+      "/projects/foodpass2.jpeg",
+      "/projects/foodpass3.jpeg",
+      "/projects/foodpass4.jpeg",
+      "/projects/foodpass5.jpeg",
+      "/projects/foodpass6.jpeg",
+      "/projects/foodpass7.jpeg",
     ], 
     accentLabel: { es: "Web + App Móvil en Tiempo Real", en: "Real-Time Web + Mobile App" },
     stack: ["Flutter", "Next.js", "Express.js", "Node.js", "PostgreSQL", "Socket.IO"],

@@ -1,6 +1,7 @@
 "use client";
 import { useState, FormEvent } from "react";
 import { Mail, FileDown, Github, Linkedin, Copy, Check, Send } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 import { profile } from "@/data/profile";
 import { useApp } from "../Providers";
 import Sparkle from "../Sparkle";
@@ -51,8 +52,8 @@ export default function ContactPanel() {
             {tr.contactSection.subtitle}
           </p>
 
-          {/* Correo + copiar */}
-          <div className="mt-6 flex flex-wrap items-center gap-2">
+          {/* Fila 1: Contacto directo (Correo + Copiar + WhatsApp) */}
+          <div className="mt-6 flex flex-wrap items-center gap-2.5">
             <a
               href={`mailto:${profile.email}`}
               className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg)] px-4 py-2.5 text-sm font-bold text-[var(--ink)] transition hover:border-[var(--accent)]"
@@ -78,14 +79,24 @@ export default function ContactPanel() {
                 </>
               )}
             </button>
+
+            <a
+              href={profile.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-[var(--border)] bg-[var(--bg)] px-4 py-2.5 text-sm font-bold text-[var(--ink)] transition hover:border-[#25D366]"
+            >
+              <FaWhatsapp className="h-4 w-4 text-[#25D366]" aria-hidden="true" />
+              <span>+51 925 069 362</span>
+            </a>
           </div>
 
-          {/* Botones de redes y descarga de CV */}
-          <div className="mt-6 flex flex-wrap gap-3">
+          {/* Fila 2: Botones principales en una sola línea (CV, LinkedIn, GitHub) */}
+          <div className="mt-5 flex flex-wrap items-center gap-3">
             <a
               href={profile.cv}
               download
-              className="inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3 text-sm font-bold text-[var(--accent-ink)] transition hover:-translate-y-0.5"
+              className="inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-bold text-[var(--accent-ink)] transition hover:-translate-y-0.5"
             >
               <FileDown className="h-4 w-4" aria-hidden="true" />
               <span>{tr.contactSection.downloadCv}</span>

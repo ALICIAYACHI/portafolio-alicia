@@ -1,11 +1,11 @@
-// Edita aquí tus datos personales. No pongas teléfono ni datos de referencias.
 export const profile = {
   name: "Alicia Noemi Yachi Bada",
   shortName: "Alicia Yachi",
   city: "Trujillo, Perú",
   email: "aliciayachib@gmail.com.pe",
-  github: "https://github.com/ALICIAYACHI", // TODO: reemplaza con tu usuario real de GitHub
-  linkedin: "http://www.linkedin.com/in/alicia-yachi-bada", // TODO: reemplaza con tu perfil real de LinkedIn
-  cv: "/CV_Alicia_Yachi.pdf", // TODO: guarda tu archivo PDF dentro de la carpeta /public
-  photo: "/aliciaportafolio.jpeg", // TODO: guarda tu foto profesional dentro de la carpeta /public
+  github: "https://github.com/ALICIAYACHI",
+  linkedin: "https://www.linkedin.com/in/alicia-yachi-bada",
+  whatsapp: "https://wa.me/51925069362?text=Hola%20Alicia,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20contactarte.",
+  cv: "/CV ALICIA YACHI.pdf",
+  photo: "/aliciaportafolio.jpeg",
 };

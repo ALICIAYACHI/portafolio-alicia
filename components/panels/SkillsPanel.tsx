@@ -41,14 +41,18 @@ export default function SkillsPanel() {
             </div>
 
             <ul className="mt-4 flex flex-wrap gap-2">
-              {group.items.map((skill) => (
-                <li
-                  key={skill}
-                  className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-bold text-[var(--ink)] transition hover:border-[var(--accent)]"
-                >
-                  {skill}
-                </li>
-              ))}
+              {group.items.map((skill) => {
+                const Icon = skill.icon;
+                return (
+                  <li
+                    key={skill.name}
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[var(--border)] bg-[var(--bg)] px-3 py-1 text-xs font-bold text-[var(--ink)] transition hover:border-[var(--accent)]"
+                  >
+                    <Icon className="h-3.5 w-3.5 shrink-0 text-[var(--accent)]" aria-hidden="true" />
+                    <span>{skill.name}</span>
+                  </li>
+                );
+              })}
             </ul>
           </div>
         ))}
